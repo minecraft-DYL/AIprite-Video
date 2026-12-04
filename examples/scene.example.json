@@ -1,0 +1,39 @@
+{
+  "width": 320,
+  "height": 180,
+  "fps": 15,
+  "durationFrames": 72,
+  "background": "#0a2a3d",
+  "tracks": [
+    {
+      "id": "bg",
+      "asset": "asset/sea.png",
+      "from": 0,
+      "keyframes": [
+        { "frame": 0, "x": 0, "y": 0, "opacity": 1 },
+        { "frame": 60, "x": -30, "y": 0, "opacity": 1 }
+      ],
+      "easing": "easeInOutQuad"
+    },
+    {
+      "id": "fish",
+      "asset": "asset/fish.png",
+      "from": 10,
+      "spriteSheet": { "cols": 2, "rows": 1, "fps": 3 },
+      "keyframes": [
+        { "frame": 0, "x": 340, "y": 78, "scale": 1 },
+        { "frame": 50, "x": 60, "y": 66, "scale": 1 },
+        { "frame": 60, "x": 40, "y": 70, "scale": 1 }
+      ],
+      "easing": "easeOutCubic"
+    }
+  ],
+  "audio": [
+    { "file": "asset/music.wav", "from": 0, "volume": 1 }
+  ],
+  "effects": [
+    { "type": "flash", "at": 0, "dur": 3, "color": "#ffffff" },
+    { "type": "shake", "at": 40, "dur": 5, "amp": 3 },
+    { "type": "fade", "at": 60, "dur": 12, "color": "#000000", "direction": "out" }
+  ]
+}
